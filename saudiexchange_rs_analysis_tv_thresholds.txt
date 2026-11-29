@@ -5,13 +5,13 @@ TradingView RS Rating Thresholds for Saudi Market
 Copy these values to your TradingView indicator settings:
 (Saudi Market Calibration section)
 
-For 99 Rating (Top 1%):   154.60
-For 90+ Rating (Top 10%): 118.93
-For 70+ Rating:           108.23
+For 99 Rating (Top 1%):   154.37
+For 90+ Rating (Top 10%): 117.93
+For 70+ Rating:           107.71
 For 50+ Rating (Median):  100.00
-For 30+ Rating:           90.80
-For 10+ Rating:           76.93
-For 1 Rating (Bottom):    62.66
+For 30+ Rating:           89.25
+For 10+ Rating:           75.60
+For 1 Rating (Bottom):    60.83
 
 ============================================================
 HOW TO USE:
@@ -23,4 +23,4 @@ HOW TO USE:
 6. Click OK
 
 These thresholds are updated daily by GitHub Actions.
-Last update: 2026-11-26 22:53:03
+Last update: 2026-11-29 21:38:38
